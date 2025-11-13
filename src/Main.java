@@ -36,6 +36,7 @@ public class Main {
         System.out.println("Minimum age " + min);
         System.out.println("Middle age: " + middle);
         System.out.println("Maximum age: " + max);
+        System.out.println("ХУЙ");
 
 
 
